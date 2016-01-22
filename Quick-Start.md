@@ -1,6 +1,6 @@
 # Quick Start #
 
-### Open Engine###
+### Open Engine ###
 
 ```java
     InetSocketAddress address = new InetSocketAddress(25000);
@@ -11,6 +11,12 @@
 
     SingleSessionEngine engine = new SingleSessionEngine(context, processor);
     engine.open();
+```
+
+### Close Engine ###
+
+```java
+    engine.close();
 ```
 
 ### Build Message ###
