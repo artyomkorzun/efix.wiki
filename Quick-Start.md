@@ -82,7 +82,7 @@
     SessionProcessor processor = new SessionProcessor(context) {
 
         @Override
-        protected void processAppMessage(Header header, MessageParser parser) {
+        protected void onAppMessage(Header header, MessageParser parser) {
             // logic
         }
 
