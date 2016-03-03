@@ -76,14 +76,21 @@
     }
 ```
 
-### Process Message ###
+### Callbacks ###
   
 ```java         
     SessionProcessor processor = new SessionProcessor(context) {
 
-        @Override
+        protected void onStatusUpdate(SessionStatus previous, SessionStatus current) {
+        }
+
+        protected void onAdminMessage(Header header, MessageParser parser) {
+        }
+
         protected void onAppMessage(Header header, MessageParser parser) {
-            // logic
+        }
+
+        protected void onError(Exception e) {
         }
 
     };
