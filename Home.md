@@ -1,1 +1,1 @@
-Welcome to the eFIX wiki!
+Welcome to the efix wiki!
