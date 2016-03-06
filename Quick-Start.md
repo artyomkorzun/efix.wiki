@@ -4,9 +4,9 @@
 
 ```java
     InetSocketAddress address = new InetSocketAddress(25000);
-    SessionID sessionID = new SessionID("SENDER_ID", "TARGET_ID");
+    SessionId sessionId = new SessionID("SENDER_ID", "TARGET_ID");
 
-    SessionContext context = new SessionContext(address, SessionType.INITIATOR, FIXVersion.FIX44, sessionID);
+    SessionContext context = new SessionContext(address, SessionType.INITIATOR, FixVersion.FIX44, sessionId);
     SessionProcessor processor = new SessionProcessor(context);
 
     SingleSessionEngine engine = new SingleSessionEngine(context, processor);
