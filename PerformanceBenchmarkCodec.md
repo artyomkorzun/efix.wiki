@@ -13,12 +13,12 @@ Build JMH benchmarks
 cd efix
 gradlew jmhJar
 ```
-Run encoding benchmark
+Run decoding benchmark
 ```
 java -jar  build/libs/efix-0.0.1-jmh.jar org.efix.message.parser.MessageParserBenchmark
 ```
 
-Run decoding benchmark
+Run encoding benchmark
 ```
 java -jar  build/libs/efix-0.0.1-jmh.jar org.efix.message.builder.MessageBuilderBenchmark
 ```
@@ -28,7 +28,9 @@ java -jar  build/libs/efix-0.0.1-jmh.jar org.efix.message.builder.MessageBuilder
 The following results were measured on i7-5960X CPU overclocked 3.0=>4.4 GHz running on Asus X99-Deluxe motherboard:
 
 
-| Benchmark              |    Result        |
-| ---------------------- |:----------------:|
-| MessageParserBenchmark |  237.014 ± 0.723 |
-| MessageBuilderBenchmark | 244 ns/op |
+| Benchmark              |  Result (ns/op)   |
+| ---------------------- |:------------------:|
+| decoding               |  237.014 ± 0.723  |
+| encoding (fast)        |  239.593 ± 0.353  |
+| encoding (checked )    |  246.071 ± 0.436  |
+
