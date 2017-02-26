@@ -13,14 +13,14 @@ Build JMH benchmarks
 cd efix
 gradlew jmhJar
 ```
-Run decoding benchmark
+Run decoding benchmark:
 ```
-java -jar  build/libs/efix-0.0.1-jmh.jar org.efix.message.parser.MessageParserBenchmark
+java $JVM_OPTS -jar build/libs/efix-0.0.1-jmh.jar org.efix.message.parser.MessageParserBenchmark
 ```
 
-Run encoding benchmark
+Run encoding benchmark:
 ```
-java -jar  build/libs/efix-0.0.1-jmh.jar org.efix.message.builder.MessageBuilderBenchmark
+java $JVM_OPTS -jar build/libs/efix-0.0.1-jmh.jar org.efix.message.builder.MessageBuilderBenchmark
 ```
 
 ## Results
@@ -28,14 +28,14 @@ java -jar  build/libs/efix-0.0.1-jmh.jar org.efix.message.builder.MessageBuilder
 The test produces the following results:
 
 | Benchmark              |  Result (ns/op)   |
-| ---------------------- |:------------------:|
-| decoding               |  228.146 ± 2.832  |
+| ---------------------- |:-----------------:|
+| decoding               |  226.397 ± 0.777  |
 | encoding (fast)        |  239.593 ± 0.353  |
-| encoding (checked )    |  246.071 ± 0.436  |
+| encoding (checked)     |  246.071 ± 0.436  |
 
 Measured on:
 
-* CPU: i7-5960X CPU overclocked 3.0=>4.6 GHz
+* CPU: i7-5960X CPU overclocked 3.0=>4.5 GHz
 * Motherboard: Asus X99-Deluxe
 * OS: CentOS 7.1 
-* JVM arguments: -Xms1G -Xmx1G -server
+* JVM_OPTS: -Xms1G -Xmx1G -server
