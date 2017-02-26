@@ -34,7 +34,7 @@ The test produces the following results:
 | encoding (checked)     |  246.071 ± 0.436  |      168.966 ± 0.106         | 
 
 The right column represents results of experimental branch (with `-jvmArgs -Defix.disable.bounds.check=true`). 
-'Fast' encoding does not not perform some of the checks (like checking buffer space on each field).
+'Fast' encoding does not perform some of the checks (like checking buffer space on each field).
 
 ####Measured on:
 
