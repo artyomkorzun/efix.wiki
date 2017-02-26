@@ -27,11 +27,13 @@ java $JVM_OPTS -jar build/libs/efix-0.0.1-jmh.jar org.efix.message.builder.Messa
 
 The test produces the following results:
 
-| Benchmark              |  Result (ns/op)   |
-| ---------------------- |:-----------------:|
-| decoding               |  226.397 ± 0.777  |
-| encoding (fast)        |  239.593 ± 0.353  |
-| encoding (checked)     |  246.071 ± 0.436  |
+| Benchmark              |  Result (ns/op)   |  Experimental Result (ns/op) |
+| ---------------------- |:-----------------:|:----------------------------:|
+| decoding               |  226.397 ± 0.777  |      169.113 ± 0.056         | 
+| encoding (fast)        |  239.593 ± 0.353  |      148.438 ± 0.472         | 
+| encoding (checked)     |  246.071 ± 0.436  |      168.966 ± 0.106         | 
+
+The right column represents results of experimental branch (with ''-jvmArgs -Defix.disable.bounds.check=true'')
 
 Measured on:
 
