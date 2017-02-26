@@ -36,7 +36,7 @@ The test produces the following results:
 The right column represents results of experimental branch (with `-jvmArgs -Defix.disable.bounds.check=true`). 
 'Fast' encoding does not not perform some of the checks (like checking buffer space on each field).
 
-!Measured on:
+####Measured on:
 
 * CPU: i7-5960X CPU overclocked 3.0=>4.5 GHz
 * Motherboard: Asus X99-Deluxe
