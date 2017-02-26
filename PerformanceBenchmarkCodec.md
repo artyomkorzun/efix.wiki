@@ -38,3 +38,4 @@ Measured on:
 * CPU: i7-5960X CPU overclocked 3.0=>4.6 GHz
 * Motherboard: Asus X99-Deluxe
 * OS: CentOS 7.1 
+* JVM arguments: -Xms1G -Xmx1G -server
