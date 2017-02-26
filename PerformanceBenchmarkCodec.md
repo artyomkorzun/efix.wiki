@@ -33,8 +33,7 @@ The test produces the following results:
 | encoding (fast)        |  239.593 ± 0.353  |      148.438 ± 0.472         | 
 | encoding (checked)     |  246.071 ± 0.436  |      168.966 ± 0.106         | 
 
-The right column represents results of experimental branch (with ''-jvmArgs -Defix.disable.bounds.check=true'')
-
+The right column represents results of experimental branch (with `-jvmArgs -Defix.disable.bounds.check=true`). 
 Measured on:
 
 * CPU: i7-5960X CPU overclocked 3.0=>4.5 GHz
